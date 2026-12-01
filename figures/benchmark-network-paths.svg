@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 646" width="1180" role="img" aria-labelledby="title desc">
+<title id="title">IoT to Azure: 14 measured delivery paths</title>
+<desc id="desc">Linux送信機から、Regular internetまたはSORACOM Arc経由でAzureに送り、同じAzure VMのReceiver appで測定した9系統14経路。</desc>
+<rect x="0" y="0" width="1180" height="646" rx="14" fill="#ffffff" stroke="#dbe4ee"/>
+<text x="30" y="42" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#18324a" font-weight="700" text-anchor="start">IoT to Azure: 14 measured delivery paths</text>
+<text x="30" y="70" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#435b6d" font-weight="400" text-anchor="start">Nov 30, 2026  /  Measured from send start to arrival in the same receiver app</text>
+<text x="117" y="111" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#18324a" font-weight="700" text-anchor="middle">Sender</text>
+<text x="352" y="111" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#18324a" font-weight="700" text-anchor="middle">Network path and sender protocol</text>
+<text x="632" y="111" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#18324a" font-weight="700" text-anchor="middle">Azure Japan East</text>
+<text x="1060" y="111" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#18324a" font-weight="700" text-anchor="middle">Shared receiver</text>
+<rect x="30" y="126" width="174" height="437" rx="8" fill="#eef3f8" stroke="none"/>
+<rect x="973" y="126" width="176" height="437" rx="8" fill="#eaf4fe" stroke="#b8d3ed"/>
+<text x="117" y="331" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#18324a" font-weight="700" text-anchor="middle">Linux sender</text>
+<text x="117" y="355" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#18324a" font-weight="400" text-anchor="middle">sender.py</text>
+<text x="1061" y="331" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#18324a" font-weight="700" text-anchor="middle">Azure VM</text>
+<text x="1061" y="355" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#18324a" font-weight="400" text-anchor="middle">Receiver app</text>
+<text x="1061" y="379" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#18324a" font-weight="400" text-anchor="middle">collector.py</text>
+<rect x="223" y="131" width="258" height="40" rx="8" fill="#f1f6fb" stroke="none"/>
+<text x="352" y="156" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#245a85" font-weight="700" text-anchor="middle">AMQP / AMQP over WSS / HTTPS</text>
+<path d="M 205 151 H 215 m -1 -4 l 6 4 -6 4" stroke="#245a85" stroke-width="1.7" fill="none"/>
+<path d="M 481 151 H 510 m -1 -4 l 6 4 -6 4" stroke="#245a85" stroke-width="1.7" fill="none"/>
+<rect x="519" y="131" width="226" height="40" rx="8" fill="#eaf4fe" stroke="#bfd6ec"/>
+<text x="632" y="156" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#18324a" font-weight="700" text-anchor="middle">Event Hubs</text>
+<path d="M 747 151 H 964 m -1 -4 l 6 4 -6 4" stroke="#245a85" stroke-width="1.7" fill="none"/>
+<rect x="755" y="139" width="198" height="24" rx="4" fill="#ffffff" stroke="none"/>
+<text x="854" y="156" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#18324a" font-weight="400" text-anchor="middle">AMQP consumer</text>
+<text x="39" y="156" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#245a85" font-weight="400" text-anchor="start">3 paths</text>
+<rect x="223" y="180" width="258" height="40" rx="8" fill="#fff3e9" stroke="none"/>
+<text x="352" y="200" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#a74815" font-weight="700" text-anchor="middle">Arc · HTTP</text>
+<text x="352" y="215" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#a74815" font-weight="400" text-anchor="middle">Beam → HTTPS</text>
+<path d="M 205 200 H 215 m -1 -4 l 6 4 -6 4" stroke="#a74815" stroke-width="1.7" fill="none"/>
+<path d="M 481 200 H 510 m -1 -4 l 6 4 -6 4" stroke="#a74815" stroke-width="1.7" fill="none"/>
+<rect x="519" y="180" width="226" height="40" rx="8" fill="#eaf4fe" stroke="#bfd6ec"/>
+<text x="632" y="205" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#18324a" font-weight="700" text-anchor="middle">Event Hubs</text>
+<path d="M 747 200 H 964 m -1 -4 l 6 4 -6 4" stroke="#a74815" stroke-width="1.7" fill="none"/>
+<rect x="755" y="188" width="198" height="24" rx="4" fill="#ffffff" stroke="none"/>
+<text x="854" y="205" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#18324a" font-weight="400" text-anchor="middle">AMQP consumer</text>
+<text x="39" y="205" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#a74815" font-weight="400" text-anchor="start">1 path</text>
+<rect x="223" y="229" width="258" height="40" rx="8" fill="#fff3e9" stroke="none"/>
+<text x="352" y="249" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#a74815" font-weight="700" text-anchor="middle">Arc · HTTP</text>
+<text x="352" y="264" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#a74815" font-weight="400" text-anchor="middle">Funnel → Event Hubs adapter</text>
+<path d="M 205 249 H 215 m -1 -4 l 6 4 -6 4" stroke="#a74815" stroke-width="1.7" fill="none"/>
+<path d="M 481 249 H 510 m -1 -4 l 6 4 -6 4" stroke="#a74815" stroke-width="1.7" fill="none"/>
+<rect x="519" y="229" width="226" height="40" rx="8" fill="#eaf4fe" stroke="#bfd6ec"/>
+<text x="632" y="254" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#18324a" font-weight="700" text-anchor="middle">Event Hubs</text>
+<path d="M 747 249 H 964 m -1 -4 l 6 4 -6 4" stroke="#a74815" stroke-width="1.7" fill="none"/>
+<rect x="755" y="237" width="198" height="24" rx="4" fill="#ffffff" stroke="none"/>
+<text x="854" y="254" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#18324a" font-weight="400" text-anchor="middle">AMQP consumer</text>
+<text x="39" y="254" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#a74815" font-weight="400" text-anchor="start">1 path</text>
+<rect x="223" y="278" width="258" height="40" rx="8" fill="#f1f6fb" stroke="none"/>
+<text x="352" y="303" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#245a85" font-weight="700" text-anchor="middle">MQTT over TLS / WSS</text>
+<path d="M 205 298 H 215 m -1 -4 l 6 4 -6 4" stroke="#245a85" stroke-width="1.7" fill="none"/>
+<path d="M 481 298 H 510 m -1 -4 l 6 4 -6 4" stroke="#245a85" stroke-width="1.7" fill="none"/>
+<rect x="519" y="278" width="226" height="40" rx="8" fill="#eaf4fe" stroke="#bfd6ec"/>
+<text x="632" y="303" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#18324a" font-weight="700" text-anchor="middle">Event Grid MQTT</text>
+<path d="M 747 298 H 964 m -1 -4 l 6 4 -6 4" stroke="#245a85" stroke-width="1.7" fill="none"/>
+<rect x="755" y="286" width="198" height="24" rx="4" fill="#ffffff" stroke="none"/>
+<text x="854" y="303" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#18324a" font-weight="400" text-anchor="middle">MQTT subscriber</text>
+<text x="39" y="303" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#245a85" font-weight="400" text-anchor="start">2 paths</text>
+<rect x="223" y="327" width="258" height="40" rx="8" fill="#fff3e9" stroke="none"/>
+<text x="352" y="347" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#a74815" font-weight="700" text-anchor="middle">Arc · MQTT</text>
+<text x="352" y="362" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#a74815" font-weight="400" text-anchor="middle">Beam → MQTT over TLS</text>
+<path d="M 205 347 H 215 m -1 -4 l 6 4 -6 4" stroke="#a74815" stroke-width="1.7" fill="none"/>
+<path d="M 481 347 H 510 m -1 -4 l 6 4 -6 4" stroke="#a74815" stroke-width="1.7" fill="none"/>
+<rect x="519" y="327" width="226" height="40" rx="8" fill="#eaf4fe" stroke="#bfd6ec"/>
+<text x="632" y="352" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#18324a" font-weight="700" text-anchor="middle">Event Grid MQTT</text>
+<path d="M 747 347 H 964 m -1 -4 l 6 4 -6 4" stroke="#a74815" stroke-width="1.7" fill="none"/>
+<rect x="755" y="335" width="198" height="24" rx="4" fill="#ffffff" stroke="none"/>
+<text x="854" y="352" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#18324a" font-weight="400" text-anchor="middle">MQTT subscriber</text>
+<text x="39" y="352" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#a74815" font-weight="400" text-anchor="start">1 path</text>
+<rect x="223" y="376" width="258" height="40" rx="8" fill="#f1f6fb" stroke="none"/>
+<text x="352" y="401" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#245a85" font-weight="700" text-anchor="middle">WSS</text>
+<path d="M 205 396 H 215 m -1 -4 l 6 4 -6 4" stroke="#245a85" stroke-width="1.7" fill="none"/>
+<path d="M 481 396 H 510 m -1 -4 l 6 4 -6 4" stroke="#245a85" stroke-width="1.7" fill="none"/>
+<rect x="519" y="376" width="226" height="40" rx="8" fill="#eaf4fe" stroke="#bfd6ec"/>
+<text x="632" y="401" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#18324a" font-weight="700" text-anchor="middle">Web PubSub</text>
+<path d="M 747 396 H 964 m -1 -4 l 6 4 -6 4" stroke="#245a85" stroke-width="1.7" fill="none"/>
+<rect x="755" y="384" width="198" height="24" rx="4" fill="#ffffff" stroke="none"/>
+<text x="854" y="401" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#18324a" font-weight="400" text-anchor="middle">WSS subscriber</text>
+<text x="39" y="401" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#245a85" font-weight="400" text-anchor="start">1 path</text>
+<rect x="223" y="425" width="258" height="40" rx="8" fill="#fff3e9" stroke="none"/>
+<text x="352" y="445" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#a74815" font-weight="700" text-anchor="middle">Arc · WS</text>
+<text x="352" y="460" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#a74815" font-weight="400" text-anchor="middle">Beam → WSS</text>
+<path d="M 205 445 H 215 m -1 -4 l 6 4 -6 4" stroke="#a74815" stroke-width="1.7" fill="none"/>
+<path d="M 481 445 H 510 m -1 -4 l 6 4 -6 4" stroke="#a74815" stroke-width="1.7" fill="none"/>
+<rect x="519" y="425" width="226" height="40" rx="8" fill="#eaf4fe" stroke="#bfd6ec"/>
+<text x="632" y="450" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#18324a" font-weight="700" text-anchor="middle">Web PubSub</text>
+<path d="M 747 445 H 964 m -1 -4 l 6 4 -6 4" stroke="#a74815" stroke-width="1.7" fill="none"/>
+<rect x="755" y="433" width="198" height="24" rx="4" fill="#ffffff" stroke="none"/>
+<text x="854" y="450" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#18324a" font-weight="400" text-anchor="middle">WSS subscriber</text>
+<text x="39" y="450" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#a74815" font-weight="400" text-anchor="start">1 path</text>
+<rect x="223" y="474" width="258" height="40" rx="8" fill="#f1f6fb" stroke="none"/>
+<text x="352" y="499" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#245a85" font-weight="700" text-anchor="middle">HTTPS / WSS</text>
+<path d="M 205 494 H 215 m -1 -4 l 6 4 -6 4" stroke="#245a85" stroke-width="1.7" fill="none"/>
+<path d="M 481 494 H 510 m -1 -4 l 6 4 -6 4" stroke="#245a85" stroke-width="1.7" fill="none"/>
+<rect x="519" y="474" width="226" height="40" rx="8" fill="#eaf4fe" stroke="#bfd6ec"/>
+<text x="632" y="499" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#18324a" font-weight="700" text-anchor="middle">Container Apps</text>
+<path d="M 747 494 H 964 m -1 -4 l 6 4 -6 4" stroke="#245a85" stroke-width="1.7" fill="none"/>
+<rect x="755" y="482" width="198" height="24" rx="4" fill="#ffffff" stroke="none"/>
+<text x="854" y="499" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#18324a" font-weight="400" text-anchor="middle">HTTPS / WSS forwarding</text>
+<text x="39" y="499" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#245a85" font-weight="400" text-anchor="start">2 paths</text>
+<rect x="223" y="523" width="258" height="40" rx="8" fill="#f1f6fb" stroke="none"/>
+<text x="352" y="548" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#245a85" font-weight="700" text-anchor="middle">HTTPS / WSS</text>
+<path d="M 205 543 H 215 m -1 -4 l 6 4 -6 4" stroke="#245a85" stroke-width="1.7" fill="none"/>
+<path d="M 481 543 H 740 m -1 -4 l 6 4 -6 4" stroke="#245a85" stroke-width="1.7" fill="none"/>
+<path d="M 747 543 H 964 m -1 -4 l 6 4 -6 4" stroke="#245a85" stroke-width="1.7" fill="none"/>
+<rect x="755" y="531" width="198" height="24" rx="4" fill="#ffffff" stroke="none"/>
+<text x="854" y="548" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#18324a" font-weight="400" text-anchor="middle">HTTPS / WSS direct</text>
+<text x="39" y="548" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#245a85" font-weight="400" text-anchor="start">2 paths</text>
+<rect x="30" y="591" width="16" height="13" rx="3" fill="#f1f6fb" stroke="#245a85"/>
+<text x="55" y="603" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#18324a" font-weight="400" text-anchor="start">Regular internet</text>
+<rect x="286" y="591" width="16" height="13" rx="3" fill="#fff3e9" stroke="#a74815"/>
+<text x="311" y="603" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#18324a" font-weight="400" text-anchor="start">SORACOM Arc (Beam / Funnel)</text>
+<text x="30" y="628" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#435b6d" font-weight="400" text-anchor="start">LTE radio was not tested. Network RTT was not assumed to be equal across regular internet and Arc paths.</text>
+</svg>
