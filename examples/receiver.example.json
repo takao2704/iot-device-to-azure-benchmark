@@ -1,0 +1,7 @@
+{
+  "experiment": "my-example-benchmark",
+  "token": "REPLACE_WITH_RANDOM_TEST_TOKEN",
+  "eh_listen": "REPLACE_WITH_EVENT_HUBS_LISTEN_CONNECTION_STRING",
+  "mqtt_host": "broker.example",
+  "pubsub_url": "wss://webpubsub.example/client/hubs/bench?access_token=REPLACE_WITH_SHORT_LIVED_JWT"
+}

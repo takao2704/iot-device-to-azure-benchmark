@@ -1,0 +1,12 @@
+{
+  "experiment": "my-example-benchmark",
+  "token": "REPLACE_WITH_RANDOM_TEST_TOKEN",
+  "vm_url": "https://collector.example",
+  "eh_send": "REPLACE_WITH_EVENT_HUBS_SEND_CONNECTION_STRING",
+  "eh_url": "https://example.servicebus.windows.net/bench/messages",
+  "eh_sas": "REPLACE_WITH_EVENT_HUBS_SEND_SAS",
+  "mqtt_host": "broker.example",
+  "pubsub_host": "webpubsub.example",
+  "pubsub_url": "wss://webpubsub.example/client/hubs/bench?access_token=REPLACE_WITH_SHORT_LIVED_JWT",
+  "ca_host": "container-app.example"
+}
